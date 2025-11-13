@@ -110,3 +110,6 @@ The app has 3 types of users with different permissions:
 - The backend must start first before the frontend
 - Make sure you have all dependencies installed (run `npm install` in both folders)
 - The backend uses MongoDB database - make sure it's configured properly
+
+
+<img width="1909" height="977" alt="image" src="https://github.com/user-attachments/assets/98c70518-dcee-4a1e-938e-32e5d812d24c" />
